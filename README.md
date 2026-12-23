@@ -22,9 +22,9 @@
 
 <p align="center">Light up the world you've been to, little by little.</p>
 
-![](./imgs/hero.png)
+![Ten Sillage screens including the track map, trip journal, flight stats, and travel passport](./imgs/hero.en.webp)
 
-Sillage is a travel app that brings tracks, trains, flights, and hotels into one place.
+Sillage brings your GPS tracks, flights, train and metro rides, hotel stays, and photos together in one travel journal.
 
 You can also replay your exploration over time and watch your routes unfold as your explored area gradually grows on the map.
 
@@ -41,9 +41,9 @@ If you want backup or sync, Sillage only sends your data to cloud storage or rem
 
 ### Journeys and Records
 
-- Record different kinds of travel data, including trains, flights, hotels, and tracks
+- Record GPS tracks, flights, train and metro rides, and hotel stays
 - Import existing data automatically from travel services and apps you already use
-- Use journeys to reconnect photos, flights, trains, tracks, and hotels into one complete trip
+- Group your records and photos by journey to revisit each trip day by day
 
 ### Photos and Memories
 
